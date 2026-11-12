@@ -4,6 +4,12 @@
 	(generator_version "9.0")
 	(uuid "538e0069-91f2-4012-bb22-80af7bb164fe")
 	(paper "A4")
+	(title_block
+		(title "MCM-81349")
+		(date "2026-11-10")
+		(rev "v2.0")
+		(company "Melexis")
+	)
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x02"
 			(pin_names

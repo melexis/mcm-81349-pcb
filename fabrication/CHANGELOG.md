@@ -8,8 +8,8 @@
 
 * Add: `D14` (`SMBJ70D-M3`) TVS diode on `VBUS`
 * Add: `VBUS` / `VMOTOR` current limiter & discharge circuits (`Q4`/`Q5` on `SLPWR`, `Q7`/`Q9` on `MCU`, with `FMMT306NX-TP` + `BC846BLT1G`)
-* Add: Switchable `~13.5V` pre-regulator from `VMOTOR` to `U4` `VS` controlled by `MCU_12V` (`Q10` `2N7002`, `Q11` `ZXMN10A07ZTA`, `R21` `100k`, `D25` `16V` Zener, `D28` `PMEG10010ELRX`)
-* Add: Overvoltage pre-regulator (`~48V` clamp) in front of `U2` (`LV2862XLVDDCR`) for up to `90V` transient `VS` protection (`Q6` `ZXMN10A07ZTA`, `R61` `100k`, `D29` `51V` Zener)
+* Add: Switchable `~13.5V` pre-regulator from `VMOTOR` to `U4` `VS` controlled by `MCU_12V` (`Q10` `2N7002`, `Q11` `FCX605TA`, `R21` `100k`, `D25` `16V` Zener, `D28` `PMEG10010ELRX`)
+* Add: Overvoltage pre-regulator (`~48V` clamp) in front of `U2` (`LV2862XLVDDCR`) for up to `90V` transient `VS` protection (`Q6` `FCX605TA`, `R61` `100k`, `D29` `51V` Zener)
 * Add: Reverse-blocking / OR-ing Schottky diodes `D16`, `D23` (`PMEG10030ELPX`) and `D28` (`PMEG10010ELRX`)
 * Add: `JP1` open solder jumper to bypass `D16`, `D23`
 * Update: `U4` changed to `MLX81349-KLW-BMX-000`
