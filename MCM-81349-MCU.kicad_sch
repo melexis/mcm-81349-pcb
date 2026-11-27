@@ -8667,7 +8667,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2k0"
+		(property "Value" "2k"
 			(at 27.94 48.2599 0)
 			(effects
 				(font
