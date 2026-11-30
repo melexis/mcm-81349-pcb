@@ -44748,18 +44748,6 @@
 			(justify right)
 		)
 	)
-	(gr_text "GND"
-		(at 121.2 83.62 0)
-		(layer "Cmts.User")
-		(uuid "915cd7ff-3529-4646-9e45-9e5bfb0ffd9c")
-		(effects
-			(font
-				(size 1.2 1.2)
-				(thickness 0.25)
-			)
-			(justify right)
-		)
-	)
 	(segment
 		(start 77.3375 87.1875)
 		(end 77.325 87.175)
