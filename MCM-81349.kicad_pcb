@@ -3843,7 +3843,7 @@
 				)
 			)
 		)
-		(property "Description" "EMVY101ARA101MKE0S"
+		(property "Description" "EMHB101ARA101MKG5S"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -10938,7 +10938,7 @@
 				)
 			)
 		)
-		(property "Description" "EMVY101ARA101MKE0S"
+		(property "Description" "EMHB101ARA101MKG5S"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -16621,7 +16621,7 @@
 			(pinfunction "EPAD")
 			(pintype "power_in")
 			(zone_connect 2)
-			(uuid "050b46c0-f448-4b6e-b7f7-13afab83679d")
+			(uuid "936f4d5f-e206-4f07-b734-165ed0fb659b")
 		)
 		(pad "41" thru_hole circle
 			(at -2.2 1.06)
@@ -16634,7 +16634,7 @@
 			(pinfunction "EPAD")
 			(pintype "power_in")
 			(zone_connect 2)
-			(uuid "050b46c0-f448-4b6e-b7f7-13afab83679d")
+			(uuid "3e225d4c-8795-47cb-b008-ac11397b5fba")
 		)
 		(pad "41" thru_hole circle
 			(at -2.2 2.46)
@@ -16647,7 +16647,7 @@
 			(pinfunction "EPAD")
 			(pintype "power_in")
 			(zone_connect 2)
-			(uuid "050b46c0-f448-4b6e-b7f7-13afab83679d")
+			(uuid "ed14bd88-22ee-45d6-a139-699742b8d600")
 		)
 		(pad "41" thru_hole circle
 			(at -2.2 3.86)
@@ -16660,7 +16660,7 @@
 			(pinfunction "EPAD")
 			(pintype "power_in")
 			(zone_connect 2)
-			(uuid "050b46c0-f448-4b6e-b7f7-13afab83679d")
+			(uuid "f929ced7-a547-4314-bfbd-f6bc981a74b8")
 		)
 		(pad "41" thru_hole circle
 			(at -1.5 1.76)
@@ -16673,7 +16673,7 @@
 			(pinfunction "EPAD")
 			(pintype "power_in")
 			(zone_connect 2)
-			(uuid "050b46c0-f448-4b6e-b7f7-13afab83679d")
+			(uuid "e7eb6fff-80c5-46c9-b549-ab0c1ab9dc9e")
 		)
 		(pad "41" smd rect
 			(at -1.5 2.46 270)
@@ -16684,7 +16684,7 @@
 			(pinfunction "EPAD")
 			(pintype "power_in")
 			(zone_connect 2)
-			(uuid "050b46c0-f448-4b6e-b7f7-13afab83679d")
+			(uuid "c87a438b-44b0-401e-832f-11615359f906")
 		)
 		(pad "41" thru_hole circle
 			(at -1.5 3.16)
@@ -16697,7 +16697,7 @@
 			(pinfunction "EPAD")
 			(pintype "power_in")
 			(zone_connect 2)
-			(uuid "050b46c0-f448-4b6e-b7f7-13afab83679d")
+			(uuid "54f57d71-f189-4828-8ee7-4e7adc6e86b1")
 		)
 		(pad "41" thru_hole circle
 			(at -0.8 1.06)
@@ -16710,7 +16710,7 @@
 			(pinfunction "EPAD")
 			(pintype "power_in")
 			(zone_connect 2)
-			(uuid "050b46c0-f448-4b6e-b7f7-13afab83679d")
+			(uuid "5200bdcb-2ce8-45ba-a931-760157036f4b")
 		)
 		(pad "41" thru_hole circle
 			(at -0.8 2.46)
@@ -16723,7 +16723,7 @@
 			(pinfunction "EPAD")
 			(pintype "power_in")
 			(zone_connect 2)
-			(uuid "050b46c0-f448-4b6e-b7f7-13afab83679d")
+			(uuid "a1bc818a-59d7-403d-9c7e-577702804663")
 		)
 		(pad "41" thru_hole circle
 			(at -0.8 3.86)
@@ -16736,7 +16736,7 @@
 			(pinfunction "EPAD")
 			(pintype "power_in")
 			(zone_connect 2)
-			(uuid "050b46c0-f448-4b6e-b7f7-13afab83679d")
+			(uuid "dd581fd0-4fe1-4c0b-9f64-63bd35595db8")
 		)
 		(pad "41" thru_hole circle
 			(at -0.1 1.76)
@@ -16749,7 +16749,7 @@
 			(pinfunction "EPAD")
 			(pintype "power_in")
 			(zone_connect 2)
-			(uuid "050b46c0-f448-4b6e-b7f7-13afab83679d")
+			(uuid "f8d9f986-a233-4bc2-974f-1daf2115b453")
 		)
 		(pad "41" thru_hole circle
 			(at -0.1 3.16)
@@ -16762,7 +16762,7 @@
 			(pinfunction "EPAD")
 			(pintype "power_in")
 			(zone_connect 2)
-			(uuid "050b46c0-f448-4b6e-b7f7-13afab83679d")
+			(uuid "1792e841-433f-4d3f-8023-c90631c39d1b")
 		)
 		(zone
 			(net 0)
