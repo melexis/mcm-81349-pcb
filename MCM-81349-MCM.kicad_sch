@@ -7147,7 +7147,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Melexis:ESP32-S3-WROOM-2"
+		(property "Footprint" "RF_Module:ESP32-S3-WROOM-1"
 			(at 128.27 67.31 0)
 			(effects
 				(font
