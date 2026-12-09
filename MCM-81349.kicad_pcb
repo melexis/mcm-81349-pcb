@@ -7689,7 +7689,7 @@
 		(path "/53205b8e-71d1-4da9-8b6f-cb03ddec8551")
 		(sheetname "/")
 		(sheetfile "MCM-81349.kicad_sch")
-		(attr exclude_from_pos_files allow_missing_courtyard)
+		(attr exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
 		(fp_poly
 			(pts
 				(xy 1.987528 0.234619) (xy 1.998908 0.253693) (xy 2.024488 0.297421) (xy 2.063002 0.363619) (xy 2.113186 0.450102)
@@ -18136,7 +18136,7 @@
 		(path "/c40abd27-fefe-4f59-b481-a15b6fe8d78b")
 		(sheetname "/")
 		(sheetfile "MCM-81349.kicad_sch")
-		(attr exclude_from_pos_files allow_missing_courtyard)
+		(attr exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
 		(fp_poly
 			(pts
 				(xy 1.729339 2.992414) (xy -1.766223 2.992414) (xy -1.766223 2.141218) (xy 1.729339 2.141218)
@@ -35096,6 +35096,7 @@
 		(path "/edcd3dbc-bcef-43b5-9116-9ff8527310ce")
 		(sheetname "/")
 		(sheetfile "MCM-81349.kicad_sch")
+		(attr exclude_from_bom)
 		(fp_poly
 			(pts
 				(xy 3.868752 0.003648) (xy 3.596237 0.003648) (xy 3.596237 -1.711594) (xy 3.868752 -1.711594)
@@ -42227,6 +42228,7 @@
 		(path "/18df3d8d-86e5-4aab-b378-ffaba5fbd037")
 		(sheetname "/")
 		(sheetfile "MCM-81349.kicad_sch")
+		(attr exclude_from_bom)
 		(fp_poly
 			(pts
 				(xy 9.992324 1.704055) (xy 9.896143 1.704055) (xy 9.896143 1.792221) (xy 9.992324 1.792221)
