@@ -6599,7 +6599,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "75c1c33c-38a2-4d9a-9cd0-d1c41eaa0048")
 		(property "Reference" "R33"
 			(at 134.62 111.76 0)
@@ -6610,7 +6610,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "/"
+		(property "Value" "~"
 			(at 135.89 114.3 0)
 			(effects
 				(font
@@ -8385,7 +8385,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "c123767f-bf20-4e1e-85ce-e10a4bfb3ebe")
 		(property "Reference" "R13"
@@ -8397,7 +8397,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "/"
+		(property "Value" "~"
 			(at 158.75 90.1699 0)
 			(effects
 				(font
@@ -8524,7 +8524,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "ca519420-48db-4eb8-b286-14d6af3b7afd")
 		(property "Reference" "R32"
 			(at 129.54 111.76 0)
@@ -8535,7 +8535,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "/"
+		(property "Value" "~"
 			(at 130.81 114.3 0)
 			(effects
 				(font
@@ -8936,7 +8936,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "db46357a-2240-4019-addb-8038c1793978")
 		(property "Reference" "R34"
 			(at 139.7 111.76 0)
@@ -8947,7 +8947,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "/"
+		(property "Value" "~"
 			(at 140.97 114.3 0)
 			(effects
 				(font

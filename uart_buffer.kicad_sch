@@ -3921,7 +3921,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "7e7be494-8fda-4847-a58d-9a3a4e1ad2ff")
 		(property "Reference" "R16"
@@ -3933,7 +3933,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "/"
+		(property "Value" "~"
 			(at 120.65 96.5199 0)
 			(effects
 				(font
@@ -5113,7 +5113,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "/"
+		(property "Value" "1715721"
 			(at 243.84 130.8101 0)
 			(effects
 				(font
