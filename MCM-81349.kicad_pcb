@@ -5464,7 +5464,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x04"
+		(property "Value" "PH1-04-UA"
 			(at 0 10 0)
 			(layer "F.Fab")
 			(hide yes)

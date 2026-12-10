@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "MCM-81349")
-		(date "2026-11-10")
+		(date "2026-12-10")
 		(rev "v2.0")
 		(company "Melexis")
 	)
@@ -3656,7 +3656,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x04"
+		(property "Value" "PH1-04-UA"
 			(at 243.84 109.2199 0)
 			(effects
 				(font
