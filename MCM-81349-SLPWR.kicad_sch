@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "MCM-81349")
-		(date "2026-11-10")
+		(date "2026-12-10")
 		(rev "v2.0")
 		(company "Melexis")
 	)
@@ -3888,7 +3888,7 @@
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "7039f4a1-3188-4b93-990f-580f3f4ad13a")
 		(property "Reference" "J2"
@@ -3900,7 +3900,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "/"
+		(property "Value" "~"
 			(at 121.9199 53.34 0)
 			(effects
 				(font
