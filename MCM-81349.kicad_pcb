@@ -3843,7 +3843,7 @@
 				)
 			)
 		)
-		(property "Description" "EMHB101ARA101MKG5S"
+		(property "Description" "Kemet EDH107M100A9RAA"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11214,7 +11214,7 @@
 				)
 			)
 		)
-		(property "Description" "EMHB101ARA101MKG5S"
+		(property "Description" "Kemet EDH107M100A9RAA"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)

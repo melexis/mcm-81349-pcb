@@ -10091,7 +10091,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "EMHB101ARA101MKG5S"
+		(property "Description" "Kemet EDH107M100A9RAA"
 			(at 116.84 31.75 0)
 			(effects
 				(font
@@ -12657,7 +12657,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "EMHB101ARA101MKG5S"
+		(property "Description" "Kemet EDH107M100A9RAA"
 			(at 102.87 31.75 0)
 			(effects
 				(font

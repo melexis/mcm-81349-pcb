@@ -18,4 +18,5 @@
 * Update: Schottky diodes `D2`, `D3`, `D8`, `D9`, `D15` upgraded from `60V` (`PMEG6010CEJF`) to `100V` (`PMEG10010ELRX`)
 * Update: `MEAS_VBUS` (`R22`/`R23`) and `MEAS_VS` (`R24`/`R25`) voltage dividers changed to `95k3` (0603) / `3k` (0402) to support up to `90V`
 * Update: Align passive values with EVB (`C20 = 10uF`, `C22 = 150pF`, `C23 = 100nF`, `R39 = 20mR`, `R40`/`R44`/`R50 = 0R`, `R9 = 1k`, `R10 = 2k`)
+* Update: `C30` and `C32` to Kemet EDH107M100A9RAA to comply with Eurocircuits soldering process
 * Remove: `U8` (`BUK7Y38-100E`), `C21`, `C37`
